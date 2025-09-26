@@ -1,0 +1,27 @@
+.footer {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: auto;
+  border-top: 1px solid #bbdefb;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+}
+
+.footer-credit {
+  font-size: 0.85rem;
+  color: #1565c0;
+}
+
+.footer-credit span {
+  font-weight: 600;
+}
